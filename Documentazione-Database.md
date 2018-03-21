@@ -5,8 +5,8 @@ Entita` | Descrizione | Attributi | Identificatore
 | Ruoli | Ruolo degli utenti | IdRuolo, Nome | IdRuolo |
 | RuoloPermesso | Associa ad ogni Ruolo.IdRuolo un Permesso.IdPermesso | IdRuolo, IdPermesso | IdRuolo, IdPermesso |
 | Permessi | Permessi degli utenti | IdPermesso, Nome | IdPermesso |
-|  |  |  |  |
-|  |  |  |  |
+| Classi | Classe frequentata dallo studente | IdClasse, Anno, Corso, Sezione | IdClasse |
+| GestioneEventi | Associa ad Utenze.IdUtente un Eventi.IdEvento | IdEvento, IdInsegnante | IdEvento, IdInsegnante |
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
