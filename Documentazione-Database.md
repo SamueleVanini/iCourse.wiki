@@ -1,4 +1,4 @@
-Entita` | Descrizione | Attributi | Identificatore 
+Relazione | Descrizione | Attributi | Identificatore 
 | ------------- | ------------- | ------------- | ------------- |
 | Utenze | Utente generico | IdUtente, Username, Password, Nome, Cognome, IdClasse, DataDiNascita, Matricola, Mail, Telefono, IdFiglio | IdUtente |
 | RuoloUtente | Associa ad ogni Utenze.IdUtente un Ruolo.IdRuolo | IdUtente, IdRuolo | IdUtente, IdRuolo |
@@ -10,8 +10,4 @@ Entita` | Descrizione | Attributi | Identificatore
 | Partecipanti | Per ogni evento specifica i partecipanti | IdEvento, IdPartecipante, IsPresente | IdEvento, IdPartecipante |
 | Eventi | Informazioni basilari di ciascun evento | IdEvento, Descrizione, Nome, CodTelegram | IdEvento |
 | MomentiEventi | Per ogni evento indica le date e i luoghi in cui si svolgera` | IdEvento, Luogo, Data, OraInizio, OraFine | IdEvento, Luogo, Data, OraInizio |
-
-Relazione | Descrizione | Entita` Coinvolte | Attributi
-| ------------- | ------------- | ------------- | ------------- |
-|  |  |  |  |
-|  |  |  |  |
+| Allegati | Tabella contenente gli eventuali Allegati.IdAllegato delle comunicazioni | IdAlleagto, File | IdAllegato |
