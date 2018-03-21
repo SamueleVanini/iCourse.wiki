@@ -11,11 +11,6 @@ Entita` | Descrizione | Attributi | Identificatore
 | Eventi | Informazioni basilari di ciascun evento | IdEvento, Descrizione, Nome, CodTelegram | IdEvento |
 | MomentiEventi | Per ogni evento indica le date e i luoghi in cui si svolgera` | IdEvento, Luogo, Data, OraInizio, OraFine | IdEvento, Luogo, Data, OraInizio |
 
-
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-
 Relazione | Descrizione | Entita` Coinvolte | Attributi
 | ------------- | ------------- | ------------- | ------------- |
 |  |  |  |  |
