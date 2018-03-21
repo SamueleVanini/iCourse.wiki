@@ -7,9 +7,11 @@ Entita` | Descrizione | Attributi | Identificatore
 | Permessi | Permessi degli utenti | IdPermesso, Nome | IdPermesso |
 | Classi | Classe frequentata dallo studente | IdClasse, Anno, Corso, Sezione | IdClasse |
 | GestioneEventi | Associa ad Utenze.IdUtente un Eventi.IdEvento | IdEvento, IdInsegnante | IdEvento, IdInsegnante |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
+| Partecipanti | Per ogni evento specifica i partecipanti | IdEvento, IdPartecipante, IsPresente | IdEvento, IdPartecipante |
+| Eventi | Informazioni basilari di ciascun evento | IdEvento, Descrizione, Nome, CodTelegram | IdEvento |
+| MomentiEventi | Per ogni evento indica le date e i luoghi in cui si svolgera` | IdEvento, Luogo, Data, OraInizio, OraFine | IdEvento, Luogo, Data, OraInizio |
+
+
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
