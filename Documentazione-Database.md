@@ -4,7 +4,7 @@ Entita` | Descrizione | Attributi | Identificatore
 | RuoloUtente | Associa ad ogni Utenze.IdUtente un Ruolo.IdRuolo | IdUtente, IdRuolo | IdUtente, IdRuolo |
 | Ruoli | Ruolo degli utenti | IdRuolo, Nome | IdRuolo |
 | RuoloPermesso | Associa ad ogni Ruolo.IdRuolo un Permesso.IdPermesso | IdRuolo, IdPermesso | IdRuolo, IdPermesso |
-| Permssi | Permessi degli utentu | IdPermesso, Nome | IdPermesso |
+| Peremssi | Permessi degli utentu | IdPermesso, Nome | IdPermesso |
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
