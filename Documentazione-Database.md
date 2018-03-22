@@ -5,7 +5,7 @@ Relazione | Descrizione | Attributi | Identificatore
 | Ruoli | Ruolo degli utenti | IdRuolo<br>Nome | IdRuolo |
 | RuoloPermesso | Associa ad ogni Ruolo.IdRuolo un Permesso.IdPermesso | IdRuolo<br>IdPermesso | IdRuolo<br>IdPermesso |
 | Permessi | Permessi degli utenti | IdPermesso<br>Nome | IdPermesso |
-| Classi | Classe frequentata dallo studente | IdClasse<br>Anno<br>Corso<br>Sezione | IdClasse |
+| Classi | Tabella delle classi esistenti nell'anno corrente | IdClasse<br>Anno<br>Corso<br>Sezione | IdClasse |
 | GestioneEventi | Associa ad Utenze.IdUtente un Eventi.IdEvento | IdEvento<br>IdInsegnante | IdEvento<br>IdInsegnante |
 | Partecipanti | Per ogni evento specifica i partecipanti | IdEvento<br>IdPartecipante<br>IsPresente | IdEvento<br>IdPartecipante |
 | Eventi | Informazioni basilari di ciascun evento | IdEvento<br>Descrizione<br>Nome<br>CodTelegram | IdEvento |
